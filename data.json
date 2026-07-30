@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Faiez Ahmad",
+        "age": 23,
+        "email": "faiez123@gmail.com",
+        "pin": 1234,
+        "account_no": "GZG1421485",
+        "balance": 10000.0,
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 10000.0,
+                "time": "31-07-2026 01:02",
+                "balance": 10000.0
+            }
+        ]
+    },
+    {
+        "name": "aman",
+        "age": 23,
+        "email": "aman1123@gmail.com",
+        "pin": 4321,
+        "account_no": "LOX8811194",
+        "balance": 2200.0,
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 2200.0,
+                "time": "31-07-2026 01:38",
+                "balance": 2200.0
+            }
+        ]
+    },
+    {
+        "name": "Abdullah",
+        "age": 21,
+        "email": "abdullah123@gmail.com",
+        "pin": 1234,
+        "account_no": "PVI9740112",
+        "balance": 500.0,
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 500.0,
+                "time": "31-07-2026 01:40",
+                "balance": 500.0
+            }
+        ]
+    }
+]
